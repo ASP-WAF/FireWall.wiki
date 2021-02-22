@@ -40,7 +40,7 @@ services.AddMvc(options =>
 services.AddMvc(options =>
     options.Filters.Add<Walter.Web.FireWall.Filters.FireWallFilter>()
 ); 
-
+````
 ### Option 2: Assign the region manually using your own framework
 For you to use your own method to resolve geographical locations you will need to implement the [IGeoFactory](https://firewallapi.asp-waf.com/?topic=html/T-Walter.Web.FireWall.Geo.IGeoFactory.htm) and inject that interface in the IServiceCollection when starting your application.
 
