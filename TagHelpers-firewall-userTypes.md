@@ -1,1 +1,1 @@
-# User Types Content filtering
+# # ![firewall tag helpers](https://www.asp-waf.com/Images/Documentation/tag.png) User Types Content filtering
