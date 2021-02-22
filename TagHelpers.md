@@ -11,3 +11,4 @@ You can enable the firewall tag helpers for your razor pages by modifying your p
 After you have done that you have the following attributes and tags will be available to you
 
 * **firewall-detect attribute** a helper method used to inject user detection script into the page [learn more](TagHelpers-firewall-detect)
+* **firewall-userTypes attribute** a helper method used to inject user detection script into the page [learn more](TagHelpers-firewall-userTypes)
