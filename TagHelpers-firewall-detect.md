@@ -1,7 +1,7 @@
 # ![firewall tag helpers](https://www.asp-waf.com/Images/Documentation/tag.png) User discovery injection
 
 When the ASP.Net framework serves a page you can instruct it to have the firewall inject the user detection script.
-There are several ways you can do this. It can be achieved manually or via the firewall-detect attribute
+There are several ways you can do this. It can be achieved manually or via the `firewall-detect` attribute
 
 ### Option 1 call the script manually
 ````HTML#
@@ -23,7 +23,8 @@ If you have customized the default script and you would like the firewall to use
 ````
 
 ### Option 3 use the `<script>` tag to inject the script
-
+As with the _<body>_ tag, the _<script>_ tag allows you to inject the user detection script or override the script using a custom script path.
+The following sample shows how to use the `firewall-detect` attribute
 ````HTML
 <body>
     <!-- your content-->
