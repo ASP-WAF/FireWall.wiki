@@ -1,0 +1,13 @@
+The .Net framework will render a razor page using HTML tags as well as custom tags. 
+This section explains how to use custom attributes to suppress or show content in your web application's output.
+ 
+# ![firewall tag helpers](https://www.asp-waf.com/Images/Documentation/tag.png) FireWall Tag Helpers
+
+You can enable the firewall tag helpers for your razor pages by modifying your projects __ViewImports.cshtml_ to include 
+````C#
+@using Walter.Web.FireWall
+@addTagHelper *, Walter.Web.FireWall
+````
+After you have done that you have the following attributes and tags will be available to you
+
+* **firewall-detect attribute** a helper method used to inject user detection script into the page [learn more](TagHelpers-firewall-detect)
