@@ -8,7 +8,9 @@ You can enable the firewall tag helpers for your razor pages by modifying your p
 @using Walter.Web.FireWall
 @addTagHelper *, Walter.Web.FireWall
 ````
-After you have done that you have the following attributes and tags will be available to you
-
+After you have done that you have the following attributes and tags will be available to you:
 * **firewall-detect attribute** a helper method used to inject user detection script into the page [learn more](TagHelpers-firewall-detect)
 * **firewall-userTypes attribute** a helper method blocking content from rendering that is of the wrong user type [learn more](TagHelpers-firewall-userTypes)
+
+## The FireWall is made to block or redirect not to generate content
+One common theme in all tag helpers is that they **allow ** or **remove ** content, they have no other function.  
