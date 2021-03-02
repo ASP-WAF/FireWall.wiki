@@ -40,6 +40,8 @@ The following ways can be used to configure user type filter attributes
 
 If you indeed to block or allows any of the other user types as specified in the [IFireWallUser.UserType](https://firewallapi.asp-waf.com/html/T-Walter.Web.FireWall.UserTypes.htm) you need to integrate that in the `firewall-userTypes-allowed `or `firewall-userTypes-blocked` attributes.
 
+### Demo
+Have a look at the tag helper demo's in the [GEO Sample](https://github.com/ASP-WAF/FireWall/tree/master/Samples/IGeoFactory%20implementation) to help you in getting started with the firewall TagHelpers as well as extending the firewall as well as the firewall's geo-TagHelpers with an IP2Location geo service.
 
 
 
